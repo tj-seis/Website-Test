@@ -1,0 +1,16 @@
+---
+title: "Breakfast"
+author: "T.J. Seislove"
+date: "4/21/2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(tidyverse)
+library(mosaic)
+library(janitor)
+```
+
+
+This morning I had yogurt for breakfast. The brand is [Too Good & Co.](https://www.heytoogoodandco.com/yogurt-cultured-ultra-filtered-milk/) To read about where I got the yogurt, [Click Here](shopping.html).

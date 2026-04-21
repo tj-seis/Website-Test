@@ -1,0 +1,12 @@
+---
+title: "Shopping"
+author: "T.J. Seislove"
+date: "4/21/2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+The other day i went shopping at [Weis Markets](https://www.weismarkets.com/stores/weis-markets-macungie-223/10483) in Macungie, PA. I purchased my breakfast for today there. To find out what I had for breakfast, [Click Here](breakfast.html).
